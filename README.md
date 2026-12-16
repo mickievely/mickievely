@@ -41,7 +41,7 @@
 ## 📈 GitHub 통계
 
 <p>
-  <img height="165" src="https://raw.githubusercontent.com/mickievely/mickievely/main/github-stats.svg?v=1600" alt="mickievely GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/mickievely/mickievely/main/github-stats.svg?v=1604" alt="mickievely GitHub stats" />
   <img height="275" src="https://raw.githubusercontent.com/mickievely/mickievely/main/github-langs.svg?v=f54018c7" alt="mickievely top langs" />
 </p>
 
